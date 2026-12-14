@@ -22,4 +22,5 @@ for i in range(n):
 print(num_list)
 '''print("/n")'''
 print(check_even_list(num_list))
+print("*****************")
 
