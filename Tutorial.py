@@ -24,3 +24,5 @@ print(num_list)
 print(check_even_list(num_list))
 print("*****************")
 
+print("hi")
+
