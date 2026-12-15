@@ -4,7 +4,7 @@ conn = dbapi.connect(
     address="dev-hdb.alstom.hub",
     port=30041,
     user="516354",
-    password="Alstom@1925DL1"
+    password="*******"
 )
 
 
