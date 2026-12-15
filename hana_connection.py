@@ -1,10 +1,11 @@
+print ("hana_connetion")
 from hdbcli import dbapi
 
 conn = dbapi.connect(
     address="dev-hdb.alstom.hub",
     port=30041,
     user="516354",
-    password="licet@123LoG"
+    password="*************"
 )
 
 
